@@ -1,0 +1,24 @@
+body{
+    background-color: bisque;
+}
+table{
+    width:60%;
+    margin: auto ;
+    border-collapse: collapse;
+}
+nav{
+    background-color: darksalmon;
+    text-align: center;
+    padding: 0%;
+}
+nav a{
+    color: aliceblue;
+    margin: 80px;
+}
+form{
+    width: 500px;
+    margin: 50px;
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 10px;
+}
